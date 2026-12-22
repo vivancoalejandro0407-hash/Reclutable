@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://reclutable.com.mx/sitemap.xml
